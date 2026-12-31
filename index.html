@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>CrushEAUT — Hẹn hò sinh viên Đại học Công nghệ Đông Á</title>
+  <meta name="description" content="CrushEAUT — Ứng dụng kết nối sinh viên Đại học Công nghệ Đông Á (EAUT) xác thực email @eaut.edu.vn, bản đồ 2D/3D Cơ sở Hà Nội & Bắc Ninh và Secret Crush.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M16 25.2s-8.4-5.2-10-10.4C4.8 11 7.4 7.3 11 7.3c2.2 0 3.9 1.2 5 2.7 1.1-1.5 2.8-2.7 5-2.7 3.6 0 6.2 3.7 5 7.5-1.6 5.2-10 10.4-10 10.4z' fill='%23ffffff'/%3E%3Cpath d='M9.5 16.4c2.1-1.8 4.4-1.8 6.5 0s4.4 1.8 6.5 0' fill='none' stroke='%231d5bd6' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- =========================================================
+       LOGIN / ONBOARDING OVERLAY (#login-overlay)
+       ========================================================= -->
+  <div id="login-overlay" class="login-overlay">
+    <div class="login-bg-decor" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+
+    <div class="login-shell">
+      <!-- Left Showcase Panel -->
+      <section class="login-hero" aria-label="Giới thiệu CrushEAUT">
+        <div class="login-hero-head">
+          <div class="brand-mark brand-mark-lg">
+            <span class="brand-logo" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+                <path d="M16 27.5s-10.2-6.4-12.2-12.8C2.4 10.1 5.6 5.6 10 5.6c2.6 0 4.6 1.4 6 3.4 1.4-2 3.4-3.4 6-3.4 4.4 0 7.6 4.5 6.2 9.1C26.2 21.1 16 27.5 16 27.5z" fill="currentColor"/>
+                <path d="M9.6 16.5c2.2-2 4.3-2 6.4 0 2.1 2 4.2 2 6.4 0" stroke="#1d5bd6" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div class="brand-text">
+              <span class="brand-name">CrushEAUT</span>
+              <span class="brand-sub">Cùng trường EAUT, cùng nhịp • 18+</span>
+            </div>
+          </div>
+          <span class="hero-live-pill">
+            <span class="pulse-dot"></span>
+            4.555+ sinh viên EAUT đã xác thực
+          </span>
+        </div>
+
+        <h1 class="login-hero-title">
+          Tìm người đi dạo <span>Phan Tây Nhạc</span> &amp; <span>Làng Đại học Bắc Ninh</span> cùng bạn.
+        </h1>
+        <p class="login-hero-desc">
+          Mạng kết nối riêng cho sinh viên Đại học Công nghệ Đông Á (EAUT) xác thực qua email <strong>@eaut.edu.vn</strong>. Khám phá bạn mới bằng bản đồ 2D/3D 2 cơ sở, tìm bạn cùng môn và bật Secret Crush kín đáo.
+        </p>
+
+        <div class="hero-feature-list">
+          <div class="hero-feature-item">
+            <span class="hero-feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </span>
+            <div>
+              <strong>100% sinh viên EAUT xác thực @eaut.edu.vn</strong>
+              <p>Kết nối 12 khoa đào tạo trên cả Cơ sở Hà Nội (Xuân Phương) và Cơ sở Bắc Ninh (Võ Cường).</p>
+            </div>
+          </div>
+          <div class="hero-feature-item">
+            <span class="hero-feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/>
+                <line x1="8" y1="2" x2="8" y2="18"/>
+                <line x1="16" y1="6" x2="16" y2="22"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Bản đồ trường 2D/3D — Tòa nhà, Môn học &amp; Tiện ích</strong>
+              <p>Tìm nhanh 12 tòa nhà (Polyco, Tòa EAUT, Tòa Việt Nam...), chỉ đường đi bộ trên thiết bị và điểm hẹn quanh trường.</p>
+            </div>
+          </div>
+          <div class="hero-feature-item">
+            <span class="hero-feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Quẹt thẻ kiểu Tinder, Secret Crush &amp; Hẹn giờ 24h</strong>
+              <p>Lưu tối đa 9 người bạn thầm thích — chỉ tiết lộ khi cả hai cùng chọn nhau.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="login-hero-stats">
+          <div class="hero-stat">
+            <strong>12</strong>
+            <span>Khoa EAUT</span>
+          </div>
+          <div class="hero-stat">
+            <strong>2</strong>
+            <span>Cơ sở HN &amp; BN</span>
+          </div>
+          <div class="hero-stat">
+            <strong>2D/3D</strong>
+            <span>Bản đồ trường</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Auth Card -->
+      <section class="login-card" aria-label="Đăng nhập sinh viên EAUT">
+        <div class="login-card-top">
+          <div>
+            <h2 class="login-card-title">Đăng nhập sinh viên EAUT</h2>
+            <p class="login-card-subtitle">Đại học Công nghệ Đông Á • 18+</p>
+          </div>
+          <button
+            id="btn-login-theme"
+            type="button"
+            class="btn btn-outline btn-sm theme-toggle-btn"
+            title="Đổi giao diện Sáng / Tối"
+            aria-label="Đổi giao diện Sáng / Tối"
+          >
+            🌙 Giao diện Tối
+          </button>
+        </div>
+
+        <!-- Dual Auth Mode Switcher -->
+        <div class="auth-tabs" role="tablist" aria-label="Chế độ xác thực">
+          <button
+            id="auth-tab-otp"
+            type="button"
+            class="auth-tab active"
+            role="tab"
+            aria-selected="true"
+          >
+            Email OTP (@eaut.edu.vn)
+          </button>
+          <button
+            id="auth-tab-google"
+            type="button"
+            class="auth-tab"
+            role="tab"
+            aria-selected="false"
+          >
+            Google OAuth (EAUT)
+          </button>
+        </div>
+
+        <!-- Dynamic Mode Context Box -->
+        <div id="cc-auth-mode-info" class="cc-auth-mode-box auth-mode-box">
+          <div id="auth-mode-desc" class="auth-mode-desc">
+            <strong>Email OTP (@eaut.edu.vn):</strong> Xác thực bằng mã OTP 6 số gửi tới email sinh viên Trường Đại học Công nghệ Đông Á cho cả Cơ sở Hà Nội &amp; Bắc Ninh.
+          </div>
+          <div id="auth-domain-pills" class="cc-auth-domain-pills domain-pills">
+            <span class="cc-domain-pill domain-pill">@eaut.edu.vn</span>
+            <span class="cc-domain-pill domain-pill">Cơ sở Hà Nội</span>
+            <span class="cc-domain-pill domain-pill">Cơ sở Bắc Ninh</span>
+          </div>
+        </div>
+
+        <!-- Auth Form -->
+        <form id="auth-form" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="auth-email-input" class="form-label">Email sinh viên EAUT (@eaut.edu.vn)</label>
+            <input
+              id="auth-email-input"
+              type="email"
+              class="form-input"
+              placeholder="vd: 20231048@eaut.edu.vn"
+              autocomplete="email"
+              value="hoangnam.cntt@eaut.edu.vn"
+            >
+          </div>
+
+          <label class="consent-row" for="auth-consent-check">
+            <input id="auth-consent-check" type="checkbox" class="consent-checkbox">
+            <span>
+              Tôi xác nhận đã <strong>đủ 18 tuổi</strong>, là sinh viên Trường Đại học Công nghệ Đông Á và đồng ý với
+              <em>Điều khoản sử dụng</em> &amp; <em>Chính sách bảo mật</em>.
+            </span>
+          </label>
+
+          <div class="auth-actions">
+            <button id="btn-auth-submit" type="submit" class="btn btn-primary btn-lg w-full">
+              Gửi mã OTP xác thực
+            </button>
+
+            <div class="auth-divider"><span>hoặc trải nghiệm nhanh</span></div>
+
+            <button id="btn-demo-enter" type="button" class="btn btn-secondary btn-lg w-full">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="5 3 19 12 5 21 5 3"/>
+              </svg>
+              Vào ngay bản Demo (Hoàng Nam • CNTT EAUT)
+            </button>
+          </div>
+        </form>
+
+        <p class="login-disclaimer" role="note">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <span>Dự án sinh viên độc lập, không phải kênh chính thức của Trường Đại học Công nghệ Đông Á (EAUT). Toàn bộ hồ sơ trong bản demo là dữ liệu giả lập.</span>
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MAIN APP SHELL (#app-shell — hidden initially)
+       ========================================================= -->
+  <div id="app-shell" class="app-shell hidden">
+    <!-- Top Header Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand-mark">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="20" height="20" fill="none">
+              <path d="M16 27.5s-10.2-6.4-12.2-12.8C2.4 10.1 5.6 5.6 10 5.6c2.6 0 4.6 1.4 6 3.4 1.4-2 3.4-3.4 6-3.4 4.4 0 7.6 4.5 6.2 9.1C26.2 21.1 16 27.5 16 27.5z" fill="currentColor"/>
+              <path d="M9.6 16.5c2.2-2 4.3-2 6.4 0 2.1 2 4.2 2 6.4 0" stroke="#1d5bd6" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">CrushEAUT</span>
+        </div>
+        <span class="topbar-campus-pill">EAUT • Hà Nội &amp; Bắc Ninh</span>
+      </div>
+
+      <div class="topbar-right">
+        <span id="badge-pro-status" class="pro-status-badge">Miễn phí</span>
+
+        <button id="btn-open-pro" type="button" class="btn btn-pro btn-sm">
+          <span>👑 Gói Pro</span>
+        </button>
+
+        <button
+          id="btn-theme-toggle"
+          type="button"
+          class="btn btn-outline btn-sm theme-toggle-btn"
+          title="Đổi giao diện Sáng / Tối"
+          aria-label="Đổi giao diện Sáng / Tối"
+        >
+          🌙 Tối
+        </button>
+
+        <button
+          id="btn-logout-demo"
+          type="button"
+          class="btn btn-ghost btn-sm"
+          title="Quay lại màn đăng nhập"
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+            <polyline points="16 17 21 12 16 7"/>
+            <line x1="21" y1="12" x2="9" y2="12"/>
+          </svg>
+          <span class="hide-xs">Đăng xuất</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Workspace: Left Desktop Sidebar + Main View Canvas -->
+    <div class="app-body">
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="Điều hướng chính">
+        <div class="sidebar-nav-list">
+          <button type="button" class="nav-item active" data-tab="discover">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2c.6 3.5-1.5 6.2-3.5 8.2C6.8 11.9 6 13.5 6 15.5a6 6 0 0 0 12 0c0-3.2-2-5.7-3.5-7.5-.3 1.4-1.2 2.2-2.2 2.5C13.2 8 13.4 4.8 12 2z"/>
+              </svg>
+            </span>
+            <span class="nav-label">Khám phá</span>
+          </button>
+
+          <button type="button" class="nav-item" data-tab="map">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/>
+                <line x1="8" y1="2" x2="8" y2="18"/>
+                <line x1="16" y1="6" x2="16" y2="22"/>
+              </svg>
+            </span>
+            <span class="nav-label">Bản đồ trường</span>
+            <span class="nav-tag">2D/3D</span>
+          </button>
+
+          <button type="button" class="nav-item" data-tab="likes">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </span>
+            <span class="nav-label">Lượt thích</span>
+            <span id="nav-likes-dot" class="nav-dot nav-likes-dot" aria-label="Có lượt thích mới"></span>
+          </button>
+
+          <button type="button" class="nav-item" data-tab="chat">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+            </span>
+            <span class="nav-label">Trò chuyện</span>
+            <span id="nav-chat-badge" class="nav-badge nav-chat-badge">2</span>
+          </button>
+
+          <button type="button" class="nav-item" data-tab="profile">
+            <span class="nav-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </span>
+            <span class="nav-label">Hồ sơ</span>
+          </button>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-mini-note">
+            <span class="verified-dot"></span>
+            <span>Đã xác thực @eaut.edu.vn</span>
+          </div>
+          <p class="sidebar-disclaimer">Dự án sinh viên độc lập • Không thuộc EAUT</p>
+        </div>
+      </nav>
+
+      <!-- Main 5 Views Container -->
+      <main class="main-content">
+        <!-- Tab 1: Discover -->
+        <section id="view-discover" class="app-view" aria-label="Khám phá">
+          <div id="discover-root" class="view-root"></div>
+        </section>
+
+        <!-- Tab 2: EAUT 2D/3D Campus Map -->
+        <section id="view-map" class="app-view hidden" aria-label="Bản đồ trường">
+          <div class="map-view-shell">
+            <div class="map-header-strip">
+              <div class="map-header-title">
+                <strong>Bản đồ trường</strong>
+                <span class="map-header-badge">EAUT • 2D/3D</span>
+              </div>
+              <p id="map-privacy-note" class="map-privacy-note">
+                Bấm ◎ hoặc Chỉ đường thì mới hỏi vị trí. Vị trí chỉ dùng trên máy bạn.
+              </p>
+            </div>
+            <div id="map-stage" class="map-stage">
+              <canvas id="campus-map-canvas"></canvas>
+              <div id="map-overlay-top" class="map-overlay-top"></div>
+              <div id="map-overlay-right" class="map-overlay-right"></div>
+              <div id="map-overlay-bottom" class="map-overlay-bottom"></div>
+              <div id="map-detail-card" class="map-detail-card hidden"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab 3: Likes & Secret Crush -->
+        <section id="view-likes" class="app-view hidden" aria-label="Lượt thích">
+          <div id="likes-root" class="view-root"></div>
+        </section>
+
+        <!-- Tab 4: Matches & Chat -->
+        <section id="view-chat" class="app-view hidden" aria-label="Trò chuyện">
+          <div id="chat-root" class="view-root"></div>
+        </section>
+
+        <!-- Tab 5: User Profile -->
+        <section id="view-profile" class="app-view hidden" aria-label="Hồ sơ">
+          <div id="profile-root" class="view-root"></div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Điều hướng di động">
+      <button type="button" class="mobile-nav-item active" data-tab="discover">
+        <span class="nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2c.6 3.5-1.5 6.2-3.5 8.2C6.8 11.9 6 13.5 6 15.5a6 6 0 0 0 12 0c0-3.2-2-5.7-3.5-7.5-.3 1.4-1.2 2.2-2.2 2.5C13.2 8 13.4 4.8 12 2z"/>
+          </svg>
+        </span>
+        <span class="nav-label">Khám phá</span>
+      </button>
+
+      <button type="button" class="mobile-nav-item" data-tab="map">
+        <span class="nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/>
+            <line x1="8" y1="2" x2="8" y2="18"/>
+            <line x1="16" y1="6" x2="16" y2="22"/>
+          </svg>
+        </span>
+        <span class="nav-label">Bản đồ trường</span>
+      </button>
+
+      <button type="button" class="mobile-nav-item" data-tab="likes">
+        <span class="nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span class="nav-dot nav-likes-dot" data-badge="likes-dot" aria-hidden="true"></span>
+        </span>
+        <span class="nav-label">Lượt thích</span>
+      </button>
+
+      <button type="button" class="mobile-nav-item" data-tab="chat">
+        <span class="nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span class="nav-badge nav-chat-badge" data-badge="chat-badge">2</span>
+        </span>
+        <span class="nav-label">Trò chuyện</span>
+      </button>
+
+      <button type="button" class="mobile-nav-item" data-tab="profile">
+        <span class="nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </span>
+        <span class="nav-label">Hồ sơ</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- =========================================================
+       SHARED MODAL & TOAST OVERLAYS
+       ========================================================= -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div id="modal-container" class="modal-container" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Exact Script Load Order per Shared Contract -->
+  <script src="data.js"></script>
+  <script src="map3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
