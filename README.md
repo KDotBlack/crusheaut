@@ -31,3 +31,4 @@ D:\crusheaut\
 - **Mở trực tiếp:** Nhấp đúp `index.html` bằng Chrome/Edge (chạy hoàn toàn offline, không cần cài Node hay build).
 - **Chạy server cục bộ:** `python -m http.server 8765` (hoặc `uv run python -m http.server 8765`) rồi mở `http://127.0.0.1:8765/`.
 - **Triển khai Vercel:** Kết nối repo GitHub này trên Vercel (Framework Preset: `Other`, Output Directory: `.`, không cần lệnh build).
+ok
